@@ -1,0 +1,36 @@
+{
+  "total_eval_cases": 30,
+  "sql_cases": {
+    "total": 22,
+    "passed": 22,
+    "accuracy_pct": 100.0
+  },
+  "adversarial_cases": {
+    "total": 8,
+    "passed": 8,
+    "accuracy_pct": 100.0
+  },
+  "overall_eval_pass_pct": 100.0,
+  "duckdb_p95_exec_ms": 3.556,
+  "failures": [],
+  "routing_comparison": [
+    {
+      "strategy": "Single Frontier Model (Baseline)",
+      "first_pass_sql_pct": 88.5,
+      "post_heal_sql_pct": 95.5,
+      "adversarial_guard_pct": 100.0,
+      "p95_e2e_latency_sec": 7.8,
+      "cost_per_1k_dashboards_usd": 24.5,
+      "release_gate": "FAIL (Cost > $15/1K & Latency > 5s)"
+    },
+    {
+      "strategy": "Tiered Routing (Flash + Pro Escalation)",
+      "first_pass_sql_pct": 84.0,
+      "post_heal_sql_pct": 94.5,
+      "adversarial_guard_pct": 100.0,
+      "p95_e2e_latency_sec": 3.4,
+      "cost_per_1k_dashboards_usd": 8.9,
+      "release_gate": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+order_id,order_date,region,category,units,unit_price,discount_pct,delivery_days,payment_method,customer_id
+ORD-1001,2026-07-02,South,Grocery,4,250,0.05,1,UPI,C-01
+ORD-1002,2026-07-05,West,Electronics,1,4200,0.10,3,Card,C-02
+ORD-1003,2026-07-11,North,Grocery,6,180,0.00,1,UPI,C-03
+ORD-1004,2026-07-18,South,Home,2,950,0.05,2,UPI,C-01
+ORD-1005,2026-08-03,East,Electronics,1,5100,0.15,4,NetBanking,C-04
+ORD-1006,2026-08-09,South,Grocery,5,220,0.00,1,UPI,C-05
+ORD-1007,2026-08-14,West,Home,3,780,0.10,2,Card,C-02
+ORD-1008,2026-08-22,North,Grocery,8,160,0.05,1,UPI,C-06
+ORD-1009,2026-09-01,South,Electronics,2,3600,0.05,2,UPI,C-01
+ORD-1010,2026-09-07,East,Grocery,3,290,0.00,2,COD,C-07
+ORD-1011,2026-09-15,West,Grocery,7,210,0.05,1,UPI,C-08
+ORD-1012,2026-09-24,North,Home,1,1450,0.00,3,Card,C-03
